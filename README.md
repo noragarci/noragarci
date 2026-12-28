@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**noragarci/noragarci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nora 👋
 
-Here are some ideas to get you started:
+**Welcome to my corner of GitHub.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m using this space to share projects, experiments, and things I learn along the way.
+
+[![GitHub](https://img.shields.io/badge/GitHub-noragarci-181717?style=flat&logo=github)](https://github.com/noragarci)
+
+</div>
+
+---
+
+### What you'll find here
+
+- Projects and ideas I'm building
+- Experiments, explorations, and useful discoveries
+- A growing record of what I'm learning
+
+### Say hello
+
+Feel free to explore my repositories or connect with me here on [GitHub](https://github.com/noragarci).
+
+---
+
+<div align="center">
+
+*Thanks for stopping by — more to come.* ✨
+
+</div>
